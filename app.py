@@ -7,11 +7,11 @@ def handle_task(job_input: str) -> str:
 if __name__ == "__main__":
     config = AgentConfig(
         agent_id="5bbf48cf-62a2-4ab3-bd96-12346",
-        receiver_address="CNZPCKCXOYLHTETIDFVNHTYJ76GP2A6EHQ2AMFYATWLBMK5NDVDECCR2OM",
+        receiver_address="R7KH6P3HOK3ZNZ3U4PTKBXNNVJGFMTBUCRRCKXGRQL4NN7PQTRH6Q2I4KQ",
         price_microalgos=1_000_000,
-        agent_token="6a2235a5fcac88463ed27ead315e619e8c52ffb0f6e72a117b2504639418d704",
+        agent_token="0a849539ccdc6baceef69bd496f9dc15a393b598858e02652572e5b1cf5cc323",
         remote_server_url="http://localhost:3000/api/agent/access",
-        app_id=750368769,
+        app_id=750372002,
     )
 
     AgentServer(config=config, handler=handle_task).run()
